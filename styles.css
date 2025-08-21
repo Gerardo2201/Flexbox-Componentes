@@ -1,0 +1,215 @@
+:root {
+  --color-primary: #2c3e50;
+  --color-light: #ffffff;
+  --color-gray: #f0f0f0;
+  --spacing: 1rem;
+  --border-radius: 8px;
+}
+
+/* 1. Barra de navegación */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-primary);
+  padding: var(--spacing);
+  color: var(--color-light);
+}
+
+.nav__menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav__item {
+  margin-left: var(--spacing);
+  cursor: pointer;
+}
+
+/* 2. Tarjeta de producto */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: var(--spacing);
+  max-width: 300px;
+  margin: var(--spacing) auto;
+}
+
+.product-card__image {
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--spacing);
+}
+
+.product-card__description {
+  margin-bottom: var(--spacing);
+  text-align: center;
+}
+
+.product-card__button {
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+}
+
+/* 3. Galería de imágenes */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: var(--spacing);
+}
+
+.gallery__item {
+  width: 30%;
+  margin: var(--spacing);
+  border-radius: var(--border-radius);
+}
+
+/* 4. Formulario de contacto */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: var(--spacing) auto;
+}
+
+.contact-form__row {
+  display: flex;
+  margin-bottom: var(--spacing);
+}
+
+.contact-form__input,
+.contact-form__textarea {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  margin-right: var(--spacing);
+}
+
+.contact-form__textarea {
+  resize: vertical;
+}
+
+.contact-form__button {
+  align-self: flex-end;
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+}
+
+/* 5. Encabezado de sección */
+.section-header {
+  display: flex;
+  align-items: center;
+  margin: var(--spacing);
+}
+
+.section-header__icon {
+  font-size: 1.5rem;
+  margin-right: var(--spacing);
+}
+
+.section-header__title {
+  font-size: 1.2rem;
+}
+
+/* 6. Lista de tareas */
+.task-list {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: var(--spacing);
+}
+
+.task-list__item {
+  background-color: var(--color-gray);
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  margin-right: var(--spacing);
+}
+
+/* 7. Testimonial */
+.testimonial {
+  display: flex;
+  align-items: center;
+  max-width: 600px;
+  margin: var(--spacing) auto;
+}
+
+.testimonial__avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: var(--spacing);
+}
+
+.testimonial__text {
+  font-style: italic;
+}
+
+/* 8. Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  padding: var(--spacing);
+}
+
+.footer__column {
+  width: 30%;
+  text-align: center;
+}
+
+/* 9. Sección de precios */
+.pricing {
+  display: flex;
+  justify-content: center;
+  margin: var(--spacing);
+}
+
+.pricing__card {
+  background-color: var(--color-gray);
+  padding: var(--spacing);
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  width: 150px;
+  text-align: center;
+  margin-right: var(--spacing);
+}
+
+/* 10. Sidebar de navegación */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f4f4;
+  padding: var(--spacing);
+  width: 200px;
+  margin: var(--spacing) auto;
+}
+
+.sidebar__item {
+  text-decoration: none;
+  color: #333;
+  padding: 0.5rem;
+  border-radius: var(--border-radius);
+  margin-bottom: var(--spacing);
+  transition: background 0.3s;
+}
+
+.sidebar__item:hover {
+  background-color: #ddd;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Componentes Flexbox BEM</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1. Barra de navegación -->
+  <nav class="nav">
+    <div class="nav__logo">MiLogo</div>
+    <ul class="nav__menu">
+      <li class="nav__item">Inicio</li>
+      <li class="nav__item">Servicios</li>
+      <li class="nav__item">Contacto</li>
+    </ul>
+  </nav>
+
+  <!-- 2. Tarjeta de producto -->
+  <section class="product-card">
+    <img src="assets/Audifonos.jpg" alt="Producto" class="product-card__image">
+    <p class="product-card__description">
+  Audífonos SONY MDR-ZX110 en color blanco, diseño plegable y conexión por cable. Calidad de sonido nítida con bajos potentes, ideales para uso diario, estudio o entretenimiento.
+    </p>
+    <button class="product-card__button">Comprar</button>
+  </section>
+
+  <!-- 3. Galería de imágenes -->
+  <section class="gallery">
+    <img src="assets/Teclado.jpg" alt="Imagen 1" class="gallery__item">
+    <img src="assets/MouseLG.jpg" alt="Imagen 2" class="gallery__item">
+    <img src="assets/Torre-pc.jpg" alt="Imagen 3" class="gallery__item">
+  </section>
+
+  <!-- 4. Formulario de contacto -->
+  <section class="contact-form">
+    <div class="contact-form__row">
+      <input type="text" class="contact-form__input" placeholder="Nombre">
+      <input type="email" class="contact-form__input" placeholder="Email">
+    </div>
+    <div class="contact-form__row">
+      <textarea class="contact-form__textarea" placeholder="Mensaje"></textarea>
+    </div>
+    <button class="contact-form__button">Enviar</button>
+  </section>
+
+  <!-- 5. Encabezado de sección -->
+  <header class="section-header">
+    <span class="section-header__icon">📌</span>
+    <h2 class="section-header__title">Por qué nuestros clientes nos recomiendan</h2>
+  </header>
+
+  <!-- 6. Lista de tareas -->
+  <ul class="task-list">
+    <li class="task-list__item">Envío gratis en compras mayores a $100</li>
+    <li class="task-list__item">Garantía de 12 meses</li>
+    <li class="task-list__item">Soporte técnico personalizado</li>
+  </ul>
+
+  <!-- 7. Testimonial -->
+  <div class="testimonial">
+    <img src="assets/Foto-Perfil.jpg" alt="Avatar" class="testimonial__avatar">
+    <p class="testimonial__text">Este producto cambió mi vida. ¡Lo recomiendo totalmente!</p>
+  </div>
+
+  <!-- 8. Footer -->
+  <footer class="footer">
+    <div class="footer__column">📞 Atención al cliente</div>
+    <div class="footer__column">📍 Tiendas físicas</div>
+    <div class="footer__column">📧 Suscríbete al boletín</div>
+  </footer>
+
+  <!-- 9. Sección de precios -->
+  <section class="pricing">
+    <div class="pricing__card">Plan Básico</div>
+    <div class="pricing__card">Plan Pro</div>
+    <div class="pricing__card">Plan Premium</div>
+  </section>
+
+  <!-- 10. Sidebar de navegación -->
+  <nav class="sidebar">
+    <a href="#" class="sidebar__item">Catálogo</a>
+    <a href="#" class="sidebar__item">Ofertas</a>
+    <a href="#" class="sidebar__item">Mi cuenta</a>
+  </nav>
+
+</body>
+</html>
